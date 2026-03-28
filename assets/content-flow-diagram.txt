@@ -1,0 +1,12 @@
+[ Pillar Page ]
+  Best Dental Clinic in Hyderabad – Complete Guide
+                (pillar-best-dental-clinic-hyderabad.md)
+                              |
+    -----------------------------------------------------------------
+    |                 |                  |                          |
+[ Implant Cost ] [ Teeth Whitening ] [ Root Canal Cost ] [ Choosing Dentist ]
+(cluster-        (cluster-teeth-     (cluster-root-     (cluster-how-to-
+implant-cost.md) whitening.md)       canal.md)          choose-dentist.md)
+
+All cluster pages link back to the Pillar Page
+Pillar page links to all cluster pages
